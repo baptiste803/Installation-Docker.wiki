@@ -7,9 +7,7 @@ Prérequis :
 Un terminal BASH Ubuntu avec le package git.
 
 Exécution du programme :                                                                                                                                              
-`git clone https://github.com/baptiste803/Installation-Docker            
-cd /Installation-Docker/        
-./dockinst.sh`
+`git clone https://github.com/baptiste803/Installation-Docker && cd /Installation-Docker/ && ./dockinst.sh`
 
 
 # Docker-Installation
@@ -21,6 +19,4 @@ Needs :
 A BASH Ubuntu terminal with the git package.
 
 Program execution :                                                                                                                                            
-`git clone https://github.com/baptiste803/Installation-Docker        
-cd /Installation-Docker/            
-./dockinst.sh`   
+`git clone https://github.com/baptiste803/Installation-Docker && cd /Installation-Docker/ && ./dockinst.sh`   
